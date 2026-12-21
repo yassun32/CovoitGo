@@ -1,0 +1,33 @@
+CovoitGo – Les acteurs et leurs fonctionnalités
+
+1. Visiteur
+Un visiteur est une personne qui utilise le site sans être connectée.
+
+Il peut :
+- Consulter la liste des trajets.
+- Rechercher un trajet.
+- Consulter les détails d'un trajet.
+- Créer un compte.
+- Se connecter.
+
+2. Passager
+Un passager est un utilisateur connecté qui souhaite réserver une place dans un trajet.
+
+Il peut :
+- Rechercher et consulter les trajets.
+- Réserver des places.
+- Consulter ses réservations.
+- Annuler une réservation.
+- Consulter le statut de ses réservations.
+- Laisser un avis après avoir participé au trajet.
+
+3. Conducteur
+Un conducteur est un utilisateur connecté qui propose des trajets aux passagers.
+
+Il peut :
+- Publier un trajet.
+- Consulter ses trajets.
+- Modifier ses trajets.
+- Supprimer ses trajets.
+- Consulter les réservations reçues.
+- Confirmer ou annuler une réservation.
