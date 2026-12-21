@@ -1,0 +1,55 @@
+
+@startuml
+left to right direction
+
+actor Visiteur
+actor Passager
+actor Conducteur
+
+rectangle CovoitGo {
+  usecase "Consulter les trajets" as UC1
+  usecase "Rechercher un trajet" as UC2
+  usecase "Consulter les détails" as UC3
+  usecase "S'inscrire" as UC4
+  usecase "Se connecter" as UC5
+
+  usecase "Réserver des places" as UC6
+  usecase "Consulter mes réservations" as UC7
+  usecase "Annuler une réservation" as UC8
+  usecase "Laisser un avis" as UC9
+
+  usecase "Publier un trajet" as UC10
+  usecase "Consulter mes trajets" as UC11
+  usecase "Modifier un trajet" as UC12
+  usecase "Supprimer un trajet" as UC13
+  usecase "Consulter les réservations reçues" as UC14
+  usecase "Modifier le statut d'une réservation" as UC15
+  usecase "Se déconnecter" as UC16
+}
+
+Visiteur -- UC1
+Visiteur -- UC2
+Visiteur -- UC3
+Visiteur -- UC4
+Visiteur -- UC5
+
+Passager -- UC1
+Passager -- UC2
+Passager -- UC3
+Passager -- UC5
+Passager -- UC6
+Passager -- UC7
+Passager -- UC8
+Passager -- UC9
+Passager -- UC16
+
+Conducteur -- UC5
+Conducteur -- UC10
+Conducteur -- UC11
+Conducteur -- UC12
+Conducteur -- UC13
+Conducteur -- UC14
+Conducteur -- UC15
+Conducteur -- UC16
+
+@enduml
